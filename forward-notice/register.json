@@ -1,7 +1,7 @@
 {
   "title": "Forward Notice: Tokenisation and Digital Payment Regulation",
-  "last_updated": "2026-11-01",
-  "status_as_of": "2026-11-01",
+  "last_updated": "2026-12-01",
+  "status_as_of": "2026-12-01",
   "scope": "Regulation that creates deadlines or obligations for blockchain infrastructure vendors: oracle networks, cross-chain interoperability, proof-of-reserve and NAV reporting, tokenised fund workflow.",
   "definitions": {
     "direct": "May regulate the vendor's own activity or designation.",
@@ -80,9 +80,10 @@
       "confidence": "high",
       "sources": [
         "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-3.html",
-        "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"
+        "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html",
+        "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
       ],
-      "last_verified": "2026-11-01",
+      "last_verified": "2026-12-01",
       "change_log": [
         {
           "date": "2026-10-10",
@@ -91,6 +92,10 @@
         {
           "date": "2026-11-01",
           "change": "Stage moved from consultation to adopted: final rule announced 21 Oct 2026, effective 18 Jan 2027"
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Added OCC Bulletin 2026-50 (21 Oct 2026) as source; effective date 18 Jan 2027 reconfirmed; no application-acceptance date stated. Federal Register publication date not confirmed at source"
         }
       ]
     },
@@ -140,16 +145,20 @@
       "who_is_obliged": "Board-supervised permitted payment stablecoin issuers and custodians",
       "vendor_effect": "passed down via customers",
       "vendor_effect_note": "Covers reserves, custodians, rehypothecation and yield arrangements with third parties; a reported reference to smart-contract and blockchain-monitoring providers could not be confirmed in the published text.",
-      "horizon": "0-6m",
+      "horizon": "no future date",
       "confidence": "medium",
       "sources": [
         "https://www.federalregister.gov/documents/2026/09/29/2026-19860/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act"
       ],
-      "last_verified": "2026-10-10",
+      "last_verified": "2026-12-01",
       "change_log": [
         {
           "date": "2026-10-10",
           "change": "Baseline entry"
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Comment period closed 30 Nov 2026; no final rule found at federalreserve.gov as of 1 Dec 2026. Horizon set to no future date"
         }
       ]
     },
@@ -724,11 +733,15 @@
       "sources": [
         "https://www.bankofengland.co.uk/paper/2026/ps/sterling-denominated-systemic-stablecoin"
       ],
-      "last_verified": "2026-10-10",
+      "last_verified": "2026-12-01",
       "change_log": [
         {
           "date": "2026-10-10",
           "change": "Baseline entry"
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Reconfirmed: Bank intends to finalise the Code of Practice by end-2026 and to consult on further supporting materials in 2027"
         }
       ]
     },
@@ -913,6 +926,11 @@
           "type": "other",
           "date": "2025-11-13",
           "note": "Ensemble next phase for real-value tokenised deposit transactions"
+        },
+        {
+          "type": "other",
+          "date": "2026-11-02",
+          "note": "EnsembleTX extended to 24/7 interbank settlement of tokenised deposit transactions in tokenised central bank money; 12 banks and 20 industry pioneers; no go-live date stated"
         }
       ],
       "who_is_obliged": "Product providers and supervised intermediaries",
@@ -922,13 +940,18 @@
       "confidence": "medium",
       "sources": [
         "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=23EC53",
-        "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2025/11/20251113-3"
+        "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2025/11/20251113-3",
+        "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
       ],
-      "last_verified": "2026-10-10",
+      "last_verified": "2026-12-01",
       "change_log": [
         {
           "date": "2026-10-10",
           "change": "Baseline entry"
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Added 2 Nov 2026 HKMA announcement of 24/7 settlement in tokenised central bank money under EnsembleTX"
         }
       ]
     },
@@ -1301,6 +1324,88 @@
       "change_log": [
         {
           "date": "2026-11-01",
+          "change": "New entry"
+        }
+      ]
+    },
+    {
+      "id": "FN-043",
+      "jurisdiction": "EU",
+      "instrument": "EBA report on the use of EMTs and other selected stablecoins in DeFi (EBA/Rep/2026/22)",
+      "body": "EBA",
+      "stage": "adopted",
+      "key_dates": [],
+      "who_is_obliged": "None directly; addressed to the European Commission",
+      "vendor_effect": "constraint",
+      "vendor_effect_note": "Published November 2026 (cover reads \"EBA/Rep/2026/22 November 2026\"; exact publication day not confirmed at source). Recommends the Commission assess whether further requirements should apply to CASPs facilitating access to DeFi, in particular lending protocols; could shape how EU CASPs route users to DeFi and what they require of protocol and oracle providers.",
+      "horizon": "no future date",
+      "confidence": "medium",
+      "sources": [
+        "https://www.eba.europa.eu/sites/default/files/2026-11/33382389-2e75-4da8-845c-4201664befe9/Report%20on%20use%20of%20EMTs%20and%20other%20stablecoins%20in%20decentralised%20finance.pdf"
+      ],
+      "last_verified": "2026-12-01",
+      "change_log": [
+        {
+          "date": "2026-12-01",
+          "change": "New entry"
+        }
+      ]
+    },
+    {
+      "id": "FN-044",
+      "jurisdiction": "International",
+      "instrument": "IOSCO Tokenization of Financial Assets: 2026 Monitoring Report (FR/06/26)",
+      "body": "IOSCO",
+      "stage": "adopted",
+      "key_dates": [
+        {
+          "type": "adoption",
+          "date": "2026-11-18",
+          "note": "Published (IOSCO/MR/25/2026, Madrid)"
+        }
+      ],
+      "who_is_obliged": "None directly; informs IOSCO members",
+      "vendor_effect": "demand driver",
+      "vendor_effect_note": "Reports regulatory attention converging on governance of smart contracts, network bridges and oracles, notes no single interoperability model has gained prominence, and tracks tokenised MMFs used as collateral; signals the controls securities regulators will expect around oracle and cross-chain infrastructure.",
+      "horizon": "no future date",
+      "confidence": "high",
+      "sources": [
+        "https://www.iosco.org/news/pdf/IOSCONEWS809.pdf",
+        "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf"
+      ],
+      "last_verified": "2026-12-01",
+      "change_log": [
+        {
+          "date": "2026-12-01",
+          "change": "New entry"
+        }
+      ]
+    },
+    {
+      "id": "FN-045",
+      "jurisdiction": "US",
+      "instrument": "CFTC staff advisory on use of crypto assets to satisfy financial resources requirements (CFTC Letter No. 26-31)",
+      "body": "CFTC",
+      "stage": "adopted",
+      "key_dates": [
+        {
+          "type": "adoption",
+          "date": "2026-11-23",
+          "note": "Staff advisory issued by DMO and DCR; non-binding"
+        }
+      ],
+      "who_is_obliged": "SEFs, DCMs and DCOs (Regulations 37.1301, 38.1101(a), 39.11(a)(2))",
+      "vendor_effect": "demand driver",
+      "vendor_effect_note": "Staff view that bitcoin, ether and payment stablecoins may count as financial resources subject to haircuts (20% minimum for BTC/ETH, 2% for payment stablecoins), but not toward liquidity sub-requirements; holding crypto on balance sheet raises demand for reliable valuation and reserve data.",
+      "horizon": "no future date",
+      "confidence": "high",
+      "sources": [
+        "https://www.cftc.gov/csl/26-31/download"
+      ],
+      "last_verified": "2026-12-01",
+      "change_log": [
+        {
+          "date": "2026-12-01",
           "change": "New entry"
         }
       ]
