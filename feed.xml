@@ -12,6 +12,14 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>DeFi Digest — Wednesday, December 2, 2026</title>
+      <description>Covering: BIS Alerts &lt;alerts@bis.org&gt;, The Defiant &lt;no-reply@mail.thedefiant.io&gt;, OMFIF &lt;noreply@omfif.org&gt;, Financial Stability Board &lt;fsb@fsb.org&gt;, DefiLlama Newsletter &lt;hi@newsletter.defillama.com&gt;</description>
+      <itunes:episodeType>full</itunes:episodeType>
+      <pubDate>Wed, 02 Dec 2026 06:49:51 +0000</pubDate>
+      <guid isPermaLink="false">defi-digest-2026-12-02</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/chainlink/episodes/defi-2026-12-02.mp3" type="audio/mpeg" length="4032000"/>
+    </item>
+    <item>
       <title>DeFi Digest — Sunday, November 29, 2026</title>
       <description>Covering: The Defiant &lt;no-reply@mail.thedefiant.io&gt;</description>
       <itunes:episodeType>full</itunes:episodeType>
@@ -482,14 +490,6 @@
       <pubDate>Sun, 27 Sep 2026 06:49:56 +0100</pubDate>
       <guid isPermaLink="false">defi-digest-2026-09-27</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/chainlink/episodes/defi-2026-09-27.mp3" type="audio/mpeg" length="4540032"/>
-    </item>
-    <item>
-      <title>DeFi Digest — Saturday, September 26, 2026</title>
-      <description>Covering: OMFIF &lt;noreply@omfif.org&gt;, FinTech Weekly &lt;news@fintechweekly.com&gt;, Converge by The Defiant &lt;no-reply@mail.thedefiant.io&gt;, The Defiant &lt;no-reply@mail.thedefiant.io&gt;, "Alex Thorn, Galaxy Research" &lt;alex.thorn@galaxy.com&gt;</description>
-      <itunes:episodeType>full</itunes:episodeType>
-      <pubDate>Sat, 26 Sep 2026 06:52:32 +0100</pubDate>
-      <guid isPermaLink="false">defi-digest-2026-09-26</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/chainlink/episodes/defi-2026-09-26.mp3" type="audio/mpeg" length="5093568"/>
     </item>
     <item>
       <title>Track B, Ep 4 — The Commercial Challenge</title>
