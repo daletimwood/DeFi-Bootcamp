@@ -12,6 +12,14 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>DeFi Digest — Friday, December 11, 2026</title>
+      <description>Covering: BIS Alert System &lt;alerts-noreply@bis.org&gt;, Trade Finance Global &lt;talks@tradefinanceglobal.com&gt;, OMFIF &lt;noreply@omfif.org&gt;, DefiLlama Research &lt;defillama-research@mail.beehiiv.com&gt;, The Defiant &lt;no-reply@mail.thedefiant.io&gt;</description>
+      <itunes:episodeType>full</itunes:episodeType>
+      <pubDate>Fri, 11 Dec 2026 06:48:02 +0000</pubDate>
+      <guid isPermaLink="false">defi-digest-2026-12-11</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/chainlink/episodes/defi-2026-12-11.mp3" type="audio/mpeg" length="6509088"/>
+    </item>
+    <item>
       <title>DeFi Digest — Thursday, December 10, 2026</title>
       <description>Covering: The Defiant &lt;no-reply@mail.thedefiant.io&gt;, Trade Finance Talks &lt;talks@tradefinanceglobal.com&gt;, OMFIF &lt;noreply@omfif.org&gt;</description>
       <itunes:episodeType>full</itunes:episodeType>
@@ -482,14 +490,6 @@
       <pubDate>Sun, 04 Oct 2026 06:37:07 +0100</pubDate>
       <guid isPermaLink="false">defi-digest-2026-10-04</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/chainlink/episodes/defi-2026-10-04.mp3" type="audio/mpeg" length="3840768"/>
-    </item>
-    <item>
-      <title>DeFi Digest — Saturday, October 3, 2026</title>
-      <description>Covering: The Defiant &lt;no-reply@mail.thedefiant.io&gt;</description>
-      <itunes:episodeType>full</itunes:episodeType>
-      <pubDate>Sat, 03 Oct 2026 06:49:19 +0100</pubDate>
-      <guid isPermaLink="false">defi-digest-2026-10-03</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/chainlink/episodes/defi-2026-10-03.mp3" type="audio/mpeg" length="3322944"/>
     </item>
     <item>
       <title>Track B, Ep 4 — The Commercial Challenge</title>
