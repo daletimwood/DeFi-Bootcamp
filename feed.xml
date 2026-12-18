@@ -12,6 +12,14 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>DeFi Digest — Friday, December 18, 2026</title>
+      <description>Covering: FinTech Weekly &lt;news@fintechweekly.com&gt;, Talos Research &lt;research@talos.com&gt;, OMFIF &lt;noreply@omfif.org&gt;, The Defiant &lt;no-reply@mail.thedefiant.io&gt;, DefiLlama Research &lt;defillama-research@mail.beehiiv.com&gt;, Trade Finance Global &lt;talks@tradefinanceglobal.com&gt;</description>
+      <itunes:episodeType>full</itunes:episodeType>
+      <pubDate>Fri, 18 Dec 2026 06:51:32 +0000</pubDate>
+      <guid isPermaLink="false">defi-digest-2026-12-18</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/chainlink/episodes/defi-2026-12-18.mp3" type="audio/mpeg" length="5174784"/>
+    </item>
+    <item>
       <title>DeFi Digest — Wednesday, December 16, 2026</title>
       <description>Covering: Trade Finance Talks &lt;talks@tradefinanceglobal.com&gt;, The Defiant &lt;no-reply@mail.thedefiant.io&gt;, Financial Stability Board &lt;fsb@fsb.org&gt;, DefiLlama Newsletter &lt;hi@newsletter.defillama.com&gt;, OMFIF &lt;noreply@omfif.org&gt;</description>
       <itunes:episodeType>full</itunes:episodeType>
@@ -482,14 +490,6 @@
       <pubDate>Thu, 08 Oct 2026 06:51:24 +0100</pubDate>
       <guid isPermaLink="false">defi-digest-2026-10-08</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/chainlink/episodes/defi-2026-10-08.mp3" type="audio/mpeg" length="6391872"/>
-    </item>
-    <item>
-      <title>DeFi Digest — Wednesday, October 7, 2026</title>
-      <description>Covering: OMFIF &lt;noreply@omfif.org&gt;, The Defiant &lt;no-reply@mail.thedefiant.io&gt;, OMFIF Digital Monetary Institute &lt;noreply@omfif.org&gt;, DefiLlama Newsletter &lt;defillama@mail.beehiiv.com&gt;</description>
-      <itunes:episodeType>full</itunes:episodeType>
-      <pubDate>Wed, 07 Oct 2026 06:51:29 +0100</pubDate>
-      <guid isPermaLink="false">defi-digest-2026-10-07</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/chainlink/episodes/defi-2026-10-07.mp3" type="audio/mpeg" length="3339648"/>
     </item>
     <item>
       <title>Track B, Ep 4 — The Commercial Challenge</title>
