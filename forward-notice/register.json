@@ -1,7 +1,7 @@
 {
   "title": "Forward Notice: Tokenisation and Digital Payment Regulation",
-  "last_updated": "2026-12-01",
-  "status_as_of": "2026-12-01",
+  "last_updated": "2026-12-25",
+  "status_as_of": "2026-12-25",
   "scope": "Regulation that creates deadlines or obligations for blockchain infrastructure vendors: oracle networks, cross-chain interoperability, proof-of-reserve and NAV reporting, tokenised fund workflow.",
   "definitions": {
     "direct": "May regulate the vendor's own activity or designation.",
@@ -68,9 +68,14 @@
           "note": "Final rule announced (OCC News Release 2026-92); BSA/AML and OFAC sanctions rules to follow in a separate rulemaking coordinated with Treasury"
         },
         {
+          "type": "other",
+          "date": "2026-12-14",
+          "note": "OCC began accepting applications and waiver requests"
+        },
+        {
           "type": "application",
           "date": "2027-01-18",
-          "note": "Final rule and GENIUS Act take effect; date for OCC to begin accepting applications not yet announced"
+          "note": "Final rule and GENIUS Act take effect"
         }
       ],
       "who_is_obliged": "OCC-supervised payment stablecoin issuers and applicants",
@@ -81,9 +86,11 @@
       "sources": [
         "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-3.html",
         "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html",
-        "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+        "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html",
+        "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html",
+        "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html"
       ],
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-25",
       "change_log": [
         {
           "date": "2026-10-10",
@@ -96,36 +103,55 @@
         {
           "date": "2026-12-01",
           "change": "Added OCC Bulletin 2026-50 (21 Oct 2026) as source; effective date 18 Jan 2027 reconfirmed; no application-acceptance date stated. Federal Register publication date not confirmed at source"
+        },
+        {
+          "date": "2026-12-25",
+          "change": "OCC accepting GENIUS Act applications and waiver requests from 14 Dec 2026 (Bulletin 2026-65); licensing manual published (Bulletin 2026-64)"
         }
       ]
     },
     {
       "id": "FN-003",
       "jurisdiction": "US",
-      "instrument": "FDIC proposed rule implementing GENIUS Act for FDIC-supervised issuers",
+      "instrument": "FDIC final rule implementing GENIUS Act for FDIC-supervised issuers",
       "body": "FDIC",
-      "stage": "consultation",
+      "stage": "adopted",
       "key_dates": [
         {
           "type": "other",
           "date": "2026-04-10",
           "note": "Published in the Federal Register; comments due 60 days after publication, calendar date not independently confirmed"
+        },
+        {
+          "type": "adoption",
+          "date": "2026-12-10",
+          "note": "FDIC Board approved final rule"
+        },
+        {
+          "type": "application",
+          "date": "2027-01-18",
+          "note": "Reported effective date; not confirmed at source"
         }
       ],
       "who_is_obliged": "FDIC-supervised payment stablecoin issuers and insured depository institutions",
       "vendor_effect": "passed down via customers",
       "vendor_effect_note": "Issuer-level requirements; vendors affected through due diligence and contract terms.",
-      "horizon": "no future date",
+      "horizon": "0-6m",
       "confidence": "medium",
       "sources": [
         "https://www.fdic.gov/news/financial-institution-letters/2026/notice-proposed-rulemaking-establish-genius-act",
-        "https://www.federalregister.gov/documents/2026/04/10/2026-06974/genius-act-requirements-and-standards-for-fdic-supervised-permitted-payment-stablecoin-issuers-and"
+        "https://www.federalregister.gov/documents/2026/04/10/2026-06974/genius-act-requirements-and-standards-for-fdic-supervised-permitted-payment-stablecoin-issuers-and",
+        "https://www.fdic.gov/news/financial-institution-letters/2026/final-rulemaking-establish-genius-act-requirements-and"
       ],
-      "last_verified": "2026-10-10",
+      "last_verified": "2026-12-25",
       "change_log": [
         {
           "date": "2026-10-10",
           "change": "Baseline entry"
+        },
+        {
+          "date": "2026-12-25",
+          "change": "Stage moved from consultation to adopted: FDIC Board approved final rule 10 Dec 2026. Effective date taken from secondary reporting, not confirmed at source"
         }
       ]
     },
@@ -596,6 +622,11 @@
           "type": "other",
           "date": "2026-07-09",
           "note": "Parliament mandate to begin negotiations; application date not set"
+        },
+        {
+          "type": "other",
+          "date": "2026-12-10",
+          "note": "Political agreement; pilot expected in 2027 (year only)"
         }
       ],
       "who_is_obliged": "Would depend on enacted text",
@@ -604,13 +635,18 @@
       "horizon": "no future date",
       "confidence": "high",
       "sources": [
-        "https://www.europarl.europa.eu/pdfs/news/expert/2026/7/press_release/20260708IPR46377/20260708IPR46377_en.pdf"
+        "https://www.europarl.europa.eu/pdfs/news/expert/2026/7/press_release/20260708IPR46377/20260708IPR46377_en.pdf",
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
       ],
-      "last_verified": "2026-10-10",
+      "last_verified": "2026-12-25",
       "change_log": [
         {
           "date": "2026-10-10",
           "change": "Baseline entry"
+        },
+        {
+          "date": "2026-12-25",
+          "change": "Parliament and Council reached political agreement 10 Dec 2026; formal adoption still required"
         }
       ]
     },
@@ -657,6 +693,11 @@
       "stage": "adopted",
       "key_dates": [
         {
+          "type": "other",
+          "date": "2027-02-28",
+          "note": "Application period closes for firms using transitional arrangements (opened 30 September 2026)"
+        },
+        {
           "type": "application",
           "date": "2027-10-25",
           "note": "New FSMA cryptoasset regulated activities commence"
@@ -665,16 +706,21 @@
       "who_is_obliged": "Firms performing specified UK cryptoasset activities",
       "vendor_effect": "direct",
       "vendor_effect_note": "Infrastructure, APIs and data feeds are not automatically regulated; authorisation turns on performing an in-scope activity such as custody or operating a trading platform.",
-      "horizon": "6-18m",
+      "horizon": "0-6m",
       "confidence": "high",
       "sources": [
-        "https://www.fca.org.uk/publication/policy/ps26-18.pdf"
+        "https://www.fca.org.uk/publication/policy/ps26-18.pdf",
+        "https://www.fca.org.uk/firms/cryptoassets-information"
       ],
-      "last_verified": "2026-10-10",
+      "last_verified": "2026-12-25",
       "change_log": [
         {
           "date": "2026-10-10",
           "change": "Baseline entry"
+        },
+        {
+          "date": "2026-12-25",
+          "change": "Added FCA application period (30 Sep 2026 to 28 Feb 2027); horizon now 0-6m"
         }
       ]
     },
@@ -710,9 +756,9 @@
     {
       "id": "FN-023",
       "jurisdiction": "UK",
-      "instrument": "Bank of England systemic sterling stablecoin policy and draft Code",
+      "instrument": "Bank of England systemic sterling stablecoin policy and Code of Practice",
       "body": "Bank of England",
-      "stage": "consultation",
+      "stage": "adopted",
       "key_dates": [
         {
           "type": "consultation close",
@@ -721,19 +767,20 @@
         },
         {
           "type": "adoption",
-          "date": "2026-12-31",
-          "note": "Intended finalisation by end-2026; not an application date"
+          "date": "2026-12-15",
+          "note": "Final policy and Code text published; Code not yet formally made, no date set"
         }
       ],
       "who_is_obliged": "Systemic sterling stablecoin issuers recognised by HM Treasury",
       "vendor_effect": "passed down via customers",
-      "vendor_effect_note": "Systemic issuer standards will shape what issuers require of reserve, reporting and settlement providers.",
-      "horizon": "0-6m",
+      "vendor_effect_note": "Redemption within 24 hours and backing of up to 70% short-term gilts and at least 30% Bank deposits shape what issuers require of reserve, reporting and settlement providers. Outsourcing and third-party notification rules to be consulted on in 2027; joint Bank and FCA DLT work in 2028.",
+      "horizon": "no future date",
       "confidence": "high",
       "sources": [
-        "https://www.bankofengland.co.uk/paper/2026/ps/sterling-denominated-systemic-stablecoin"
+        "https://www.bankofengland.co.uk/paper/2026/ps/sterling-denominated-systemic-stablecoin",
+        "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice"
       ],
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-25",
       "change_log": [
         {
           "date": "2026-10-10",
@@ -742,6 +789,10 @@
         {
           "date": "2026-12-01",
           "change": "Reconfirmed: Bank intends to finalise the Code of Practice by end-2026 and to consult on further supporting materials in 2027"
+        },
+        {
+          "date": "2026-12-25",
+          "change": "Stage moved from consultation to adopted: final policy statement and Code of Practice text published 15 Dec 2026. Code not formally made until HM Treasury confers statutory trust powers"
         }
       ]
     },
@@ -1056,13 +1107,18 @@
       "horizon": "no future date",
       "confidence": "high",
       "sources": [
-        "https://www.bis.org/committees/bcbs/basel-framework/81565/chapter.pdf"
+        "https://www.bis.org/committees/bcbs/basel-framework/81565/chapter.pdf",
+        "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures"
       ],
-      "last_verified": "2026-10-10",
+      "last_verified": "2026-12-25",
       "change_log": [
         {
           "date": "2026-10-10",
           "change": "Baseline entry"
+        },
+        {
+          "date": "2026-12-25",
+          "change": "Basel Committee said on 3 Dec 2026 it is continuing its targeted review of the cryptoasset standard; update due Q1 2027"
         }
       ]
     },
@@ -1286,7 +1342,7 @@
       "who_is_obliged": "FCA-regulated firms, including future cryptoasset firms",
       "vendor_effect": "passed down via customers",
       "vendor_effect_note": "Adds cryptoasset content reflecting the October 2027 regime; firms’ financial-crime controls (screening, analytics) will be reflected in vendor requirements.",
-      "horizon": "0-6m",
+      "horizon": "no future date",
       "confidence": "high",
       "sources": [
         "https://www.fca.org.uk/publications/consultation-papers/cp26-38-financial-crime-guide-updates"
@@ -1296,6 +1352,10 @@
         {
           "date": "2026-11-01",
           "change": "New entry"
+        },
+        {
+          "date": "2026-12-25",
+          "change": "Comment period closed 24 Dec 2026; horizon set to no future date"
         }
       ]
     },
@@ -1406,6 +1466,144 @@
       "change_log": [
         {
           "date": "2026-12-01",
+          "change": "New entry"
+        }
+      ]
+    },
+    {
+      "id": "FN-046",
+      "jurisdiction": "US",
+      "instrument": "SEC proposed broker-dealer financial responsibility rules for tokenized securities and non-security crypto assets (File No. S7-2026-41)",
+      "body": "SEC",
+      "stage": "consultation",
+      "key_dates": [
+        {
+          "type": "other",
+          "date": "2026-12-08",
+          "note": "Proposed"
+        },
+        {
+          "type": "other",
+          "date": "2026-12-17",
+          "note": "Published in the Federal Register; comment due date not confirmed"
+        }
+      ],
+      "who_is_obliged": "Registered broker-dealers, if adopted",
+      "vendor_effect": "passed down via customers",
+      "vendor_effect_note": "Sets custody, net capital and recordkeeping terms for broker-dealers holding tokenized securities and crypto assets, which would shape what they require of custody and ledger infrastructure suppliers.",
+      "horizon": "no future date",
+      "confidence": "medium",
+      "sources": [
+        "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+        "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security"
+      ],
+      "last_verified": "2026-12-25",
+      "change_log": [
+        {
+          "date": "2026-12-25",
+          "change": "New entry"
+        }
+      ]
+    },
+    {
+      "id": "FN-047",
+      "jurisdiction": "US",
+      "instrument": "CFTC final rule: Prediction Markets; Public Interest Determinations (91 FR 80646)",
+      "body": "CFTC",
+      "stage": "adopted",
+      "key_dates": [
+        {
+          "type": "adoption",
+          "date": "2026-12-09",
+          "note": "Published in the Federal Register"
+        },
+        {
+          "type": "application",
+          "date": "2027-02-08",
+          "note": "Reported effective date; not confirmed at source"
+        }
+      ],
+      "who_is_obliged": "CFTC-registered entities listing or clearing event contracts",
+      "vendor_effect": "constraint",
+      "vendor_effect_note": "Further specifies which event contracts may be found contrary to the public interest, limiting the markets for which resolution data is needed.",
+      "horizon": "0-6m",
+      "confidence": "medium",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations"
+      ],
+      "last_verified": "2026-12-25",
+      "change_log": [
+        {
+          "date": "2026-12-25",
+          "change": "New entry"
+        }
+      ]
+    },
+    {
+      "id": "FN-048",
+      "jurisdiction": "UK",
+      "instrument": "Tokenisation Roadmap for wholesale markets",
+      "body": "FCA / Bank of England",
+      "stage": "adopted",
+      "key_dates": [
+        {
+          "type": "other",
+          "date": "2027-01-01",
+          "note": "Draft DLT operational resilience guidance for consultation planned January 2027 (month only)"
+        },
+        {
+          "type": "application",
+          "date": "2027-10-25",
+          "note": "UK stablecoin regime goes live"
+        }
+      ],
+      "who_is_obliged": "None directly; sets out planned guidance",
+      "vendor_effect": "demand driver",
+      "vendor_effect_note": "Plans guidance on blockchain operational resilience and safeguarding of tokenised assets, work on interoperability between ledgers and a second phase of fund tokenisation. Oracles are not named.",
+      "horizon": "0-6m",
+      "confidence": "medium",
+      "sources": [
+        "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
+      ],
+      "last_verified": "2026-12-25",
+      "change_log": [
+        {
+          "date": "2026-12-25",
+          "change": "New entry"
+        }
+      ]
+    },
+    {
+      "id": "FN-049",
+      "jurisdiction": "Hong Kong",
+      "instrument": "Virtual Asset Services Legislation (Amendment) Bill 2026",
+      "body": "Financial Services and the Treasury Bureau / Legislative Council",
+      "stage": "proposed",
+      "key_dates": [
+        {
+          "type": "other",
+          "date": "2026-11-20",
+          "note": "Gazetted"
+        },
+        {
+          "type": "other",
+          "date": "2026-12-02",
+          "note": "Scheduled First Reading"
+        }
+      ],
+      "who_is_obliged": "Providers of virtual asset dealing, advisory, management and custody services, if enacted",
+      "vendor_effect": "direct",
+      "vendor_effect_note": "Applies to a vendor only if it performs one of the four services; custody rules focus on safekeeping client private keys.",
+      "horizon": "no future date",
+      "confidence": "medium",
+      "sources": [
+        "https://www.info.gov.hk/gia/general/202611/20/P2026112000582.htm",
+        "https://www.legco.gov.hk/yr2026/english/bills/b202611201.pdf"
+      ],
+      "last_verified": "2026-12-25",
+      "change_log": [
+        {
+          "date": "2026-12-25",
           "change": "New entry"
         }
       ]
